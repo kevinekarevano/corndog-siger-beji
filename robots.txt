@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://corndogsiger-beji.biz.id/sitemap.xml

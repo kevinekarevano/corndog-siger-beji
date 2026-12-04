@@ -1,6 +1,9 @@
 # Corndog Siger Beji — Landing Page Website
 
-Website resmi **Corndog Siger — Unit Beji Timur, Depok** (`#SigerSipalingLumer`), dibangun dengan HTML5, CSS3, dan Vanilla JavaScript (tanpa framework, ringan, dan siap hosting gratis di GitHub Pages / Netlify).
+Website resmi **Corndog Siger — Unit Beji Timur, Depok** (`#SigerSipalingLumer`), dibangun dengan HTML5, CSS3, dan Vanilla JavaScript (tanpa framework, ringan, SEO-ready, dan di-deploy di Vercel).
+
+- **Website Live:** https://corndogsiger-beji.biz.id/
+- **Backup URL (Vercel):** https://corndogsiger-beji.vercel.app/
 
 Proyek ini dibuat sebagai bagian dari Tugas UAS Mata Kuliah **Kewarganegaraan** — Program Studi **Teknik Multimedia Digital (TMD), Politeknik Negeri Jakarta**.
 
