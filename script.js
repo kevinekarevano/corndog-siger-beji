@@ -328,6 +328,58 @@
   initMenuCarousel(document.getElementById('sliderManis'), MENU_DATA.manis);
 
   /* ========================================================================
+     5. SIMPLE ON-SCROLL REVEAL ANIMATIONS (INTERSECTION OBSERVER)
+  ======================================================================== */
+  const revealEls = Array.from(document.querySelectorAll('[data-reveal]'));
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (revealEls.length > 0 && !prefersReducedMotion && 'IntersectionObserver' in window) {
+    document.documentElement.classList.add('has-reveal-js');
+
+    revealEls.forEach((el) => {
+      const delay = el.dataset.revealDelay;
+      if (delay) el.style.setProperty('--reveal-delay', `${delay}ms`);
+    });
+
+    const revealObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-revealed');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.05, rootMargin: '0px 0px -10px 0px' }
+    );
+
+    const checkVisibleReveals = () => {
+      const docEl = document.documentElement;
+      const atBottom = (window.scrollY || docEl.scrollTop || 0) + window.innerHeight >= docEl.scrollHeight - 48;
+      revealEls.forEach((el) => {
+        if (el.classList.contains('is-revealed')) return;
+        const rect = el.getBoundingClientRect();
+        if (atBottom || rect.top < window.innerHeight * 0.94) {
+          el.classList.add('is-revealed');
+          revealObserver.unobserve(el);
+        }
+      });
+    };
+
+    revealEls.forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.94) {
+        el.classList.add('is-revealed');
+      } else {
+        revealObserver.observe(el);
+      }
+    });
+
+    window.addEventListener('scroll', checkVisibleReveals, { passive: true });
+    window.addEventListener('resize', checkVisibleReveals, { passive: true });
+  }
+
+  /* ========================================================================
      HELPER: TOUCH SWIPE DETECTOR FOR MOBILE & TABLET
   ======================================================================== */
   function attachSwipe(el, onSwipeLeft, onSwipeRight) {
