@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corndog Siger Beji — #SigerSipalingLumer | Korean Street Food Depok</title>
+  <meta name="description" content="Corndog Siger Beji Timur, Depok — Korean street food spesial corndog mozzarella tarik yang lumer dan paket frozen siap goreng. Buka setiap hari 11.00–23.00 WIB." />
+  <link rel="icon" type="image/png" href="assets/logo-color.png" />
+
+  <!-- Google Fonts: Montserrat & Plus Jakarta Sans (exact Figma typefaces) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- =========================================================
+       FIXED TOP HEADER — SCROLL PROGRESS BAR & NAVBAR
+  ========================================================== -->
+  <header class="site-header" id="siteHeader">
+    <!-- Real-time Scroll Progress Track + Riding Corndog Thumb -->
+    <div class="scroll-progress-wrap" aria-hidden="true">
+      <div class="scroll-progress-track"></div>
+      <div class="scroll-progress-rider" id="scrollProgressRider">
+        <div class="scroll-progress-fill" id="scrollProgressFill"></div>
+        <img
+          src="assets/corndog-thumb.svg"
+          alt=""
+          class="scroll-progress-thumb"
+          width="54"
+          height="13"
+        />
+      </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <div class="navbar-inner">
+      <a href="#beranda" class="brand-lockup" aria-label="Corndog Siger Beji — Kembali ke Beranda">
+        <span class="brand-logo-box">
+          <img src="assets/logo-white.png" alt="Logo Corndog Siger" class="brand-logo-img" />
+        </span>
+        <img src="assets/siluet-divider.svg" alt="" class="brand-divider" aria-hidden="true" />
+        <span class="brand-hashtag" aria-label="#SigerSipalingLumer">
+          <span class="brand-hash">#</span>
+          <span class="brand-hash-words">
+            <span>Siger</span>
+            <span>Sipaling</span>
+            <span>Lumer</span>
+          </span>
+        </span>
+      </a>
+
+      <!-- Desktop & Tablet Navigation Links -->
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#beranda" class="nav-link is-active" data-section="beranda">
+          <span>Beranda</span>
+          <span class="nav-active-line" aria-hidden="true"></span>
+        </a>
+        <a href="#tentang" class="nav-link" data-section="tentang">
+          <span>Tentang</span>
+          <span class="nav-active-line" aria-hidden="true"></span>
+        </a>
+        <a href="#menu-asin" class="nav-link" data-section="menu">
+          <span>Menu</span>
+          <span class="nav-active-line" aria-hidden="true"></span>
+        </a>
+        <a href="#frozen" class="nav-link" data-section="frozen">
+          <span>Frozen</span>
+          <span class="nav-active-line" aria-hidden="true"></span>
+        </a>
+        <a href="#lokasi" class="nav-link" data-section="lokasi">
+          <span>Lokasi</span>
+          <span class="nav-active-line" aria-hidden="true"></span>
+        </a>
+        <a href="#kontak" class="nav-link" data-section="kontak">
+          <span>Kontak</span>
+          <span class="nav-active-line" aria-hidden="true"></span>
+        </a>
+      </nav>
+
+      <!-- Right Controls (WhatsApp CTA + Mobile Hamburger) -->
+      <div class="nav-right">
+        <a
+          href="https://wa.me/6282248846396?text=Halo%20Corndog%20Siger%20Beji%2C%20saya%20mau%20pesan%20corndog!"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-yellow btn-nav-cta"
+        >
+          <span>Pesan Sekarang</span>
+          <img src="assets/icon-wa-dark.svg" alt="" class="btn-icon-wa" aria-hidden="true" />
+        </a>
+
+        <button
+          type="button"
+          class="hamburger-btn"
+          id="hamburgerBtn"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span class="hamburger-icon" aria-hidden="true">
+            <span class="hb-line hb-line-1"></span>
+            <span class="hb-line hb-line-2"></span>
+            <span class="hb-line hb-line-3"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Slide-Down Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <nav class="mobile-drawer-nav" aria-label="Navigasi mobile">
+        <a href="#beranda" class="drawer-link" data-drawer-close>
+          <span>Beranda</span>
+          <span class="drawer-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a href="#tentang" class="drawer-link" data-drawer-close>
+          <span>Tentang Kami</span>
+          <span class="drawer-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a href="#menu-asin" class="drawer-link" data-drawer-close>
+          <span>Menu Asin</span>
+          <span class="drawer-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a href="#menu-manis" class="drawer-link" data-drawer-close>
+          <span>Menu Manis</span>
+          <span class="drawer-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a href="#frozen" class="drawer-link" data-drawer-close>
+          <span>Frozen Food</span>
+          <span class="drawer-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a href="#lokasi" class="drawer-link" data-drawer-close>
+          <span>Lokasi &amp; Kontak</span>
+          <span class="drawer-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a
+          href="https://wa.me/6282248846396?text=Halo%20Corndog%20Siger%20Beji%2C%20saya%20mau%20pesan%20corndog!"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-yellow btn-drawer-cta"
+          data-drawer-close
+        >
+          <span>Pesan Sekarang</span>
+          <img src="assets/icon-wa-dark.svg" alt="" class="btn-icon-wa" aria-hidden="true" />
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         01 / HERO SECTION (INTERACTIVE TURNTABLE)
+    ========================================================== -->
+    <section class="sec-hero" id="beranda" aria-label="Beranda Corndog Siger">
+      <!-- Lightning Sunburst Background (centered ray apex on all viewports) -->
+      <div class="hero-bg-petir" aria-hidden="true">
+        <img src="assets/bg-petir-hero.svg" alt="" class="hero-bg-petir-img" />
+      </div>
+
+      <!-- Pixel-Locked CORNDOG SIGER Vector Wordmark -->
+      <h1 class="hero-wordmark" aria-label="Corndog Siger">
+        <img src="assets/hero-corndog.svg" alt="CORNDOG" class="hero-wordmark-corndog" />
+        <img src="assets/hero-siger.svg" alt="SIGER" class="hero-wordmark-siger" />
+      </h1>
+
+      <!-- Interactive Spinning Turntable Stage -->
+      <div class="turntable-stage" id="heroTurntable" role="region" aria-roledescription="carousel" aria-label="Showcase Menu Favorit Corndog Siger">
+        <div class="turntable-wheel" id="turntableWheel">
+          <div class="turntable-disc" aria-hidden="true"></div>
+          <div class="turntable-groove g1" aria-hidden="true"></div>
+          <div class="turntable-groove g2" aria-hidden="true"></div>
+          <div class="turntable-groove g3" aria-hidden="true"></div>
+          <div class="turntable-groove g4" aria-hidden="true"></div>
+          <div class="turntable-groove g5" aria-hidden="true"></div>
+          <div class="turntable-groove g6" aria-hidden="true"></div>
+
+          <!-- 8 Plate-Only Transparent Cutouts spaced every 45 deg around the turntable -->
+          <button type="button" class="dish-slot" data-slot="0" aria-label="Corndog Sosis Mozarella">
+            <img src="assets/menu-sosis-mozarella.png" alt="Corndog Sosis Mozarella" class="dish-img" draggable="false" />
+          </button>
+          <button type="button" class="dish-slot" data-slot="1" aria-label="Corndog Sosis Mozarella Kentang">
+            <img src="assets/menu-sosis-mozarella-kentang.png" alt="Corndog Sosis Mozarella Kentang" class="dish-img" draggable="false" />
+          </button>
+          <button type="button" class="dish-slot" data-slot="2" aria-label="Corndog Mozarella Coklat">
+            <img src="assets/menu-mozarella-coklat.png" alt="Corndog Mozarella Coklat" class="dish-img" draggable="false" />
+          </button>
+          <button type="button" class="dish-slot" data-slot="3" aria-label="Corndog Mozarella Taro">
+            <img src="assets/menu-mozarella-taro.png" alt="Corndog Mozarella Taro" class="dish-img" draggable="false" />
+          </button>
+          <button type="button" class="dish-slot" data-slot="4" aria-label="Corndog Sosis Original">
+            <img src="assets/menu-sosis-original.png" alt="Corndog Sosis Original" class="dish-img" draggable="false" />
+          </button>
+          <button type="button" class="dish-slot" data-slot="5" aria-label="Corndog Mozarella Matcha">
+            <img src="assets/menu-mozarella-matcha.png" alt="Corndog Mozarella Matcha" class="dish-img" draggable="false" />
+          </button>
+          <button type="button" class="dish-slot" data-slot="6" aria-label="Corndog Mozarella Strawberry">
+            <img src="assets/menu-mozarella-strawberry.png" alt="Corndog Mozarella Strawberry" class="dish-img" draggable="false" />
+          </button>
+          <button type="button" class="dish-slot" data-slot="7" aria-label="Corndog Mozarella Tiramisu">
+            <img src="assets/menu-mozarella-tiramisu.png" alt="Corndog Mozarella Tiramisu" class="dish-img" draggable="false" />
+          </button>
+        </div>
+
+        <!-- Turntable Controls -->
+        <div class="turntable-controls">
+          <div class="turntable-btn-row">
+            <button type="button" class="circle-ctrl hero-ctrl" id="heroPrev" aria-label="Piring sebelumnya">
+              <img src="assets/icon-arrow-left-white.svg" alt="" width="18" height="18" aria-hidden="true" />
+            </button>
+            <a href="#menu-asin" class="btn-hero-menu">
+              <span>Lihat Menu</span>
+              <img src="assets/corndog-btn-yellow.svg" alt="" class="btn-icon-corndog" aria-hidden="true" />
+            </a>
+            <button type="button" class="circle-ctrl hero-ctrl" id="heroNext" aria-label="Piring berikutnya">
+              <img src="assets/icon-arrow-right-white.svg" alt="" width="18" height="18" aria-hidden="true" />
+            </button>
+          </div>
+          <div class="dots-row hero-dots" id="heroDots" role="tablist" aria-label="Pilih slide hero">
+            <button type="button" class="dot is-active" data-hero-dot="0" aria-label="Slide 1"></button>
+            <button type="button" class="dot" data-hero-dot="1" aria-label="Slide 2"></button>
+            <button type="button" class="dot" data-hero-dot="2" aria-label="Slide 3"></button>
+            <button type="button" class="dot" data-hero-dot="3" aria-label="Slide 4"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         02 / INFINITE RUNNING TEXT MARQUEE
+    ========================================================== -->
+    <section class="sec-marquee" aria-label="Corndog Siger Running Text">
+      <div class="marquee-viewport">
+        <div class="marquee-track">
+          <!-- Set A -->
+          <div class="marquee-group">
+            <span class="marquee-item"><img src="assets/corndog-marquee.svg" alt="" class="marquee-corndog" aria-hidden="true" /><span>Corndog Siger</span></span>
+            <span class="marquee-item"><img src="assets/corndog-marquee.svg" alt="" class="marquee-corndog" aria-hidden="true" /><span>Corndog Siger</span></span>
+            <span class="marquee-item"><img src="assets/corndog-marquee.svg" alt="" class="marquee-corndog" aria-hidden="true" /><span>Corndog Siger</span></span>
+            <span class="marquee-item"><img src="assets/corndog-marquee.svg" alt="" class="marquee-corndog" aria-hidden="true" /><span>Corndog Siger</span></span>
+            <span class="marquee-item"><img src="assets/corndog-marquee.svg" alt="" class="marquee-corndog" aria-hidden="true" /><span>Corndog Siger</span></span>
+            <span class="marquee-item"><img src="assets/corndog-marquee.svg" alt="" class="marquee-corndog" aria-hidden="true" /><span>Corndog Siger</span></span>
+          </div>
+          <!-- Set B (exact duplicate for seamless -50% infinite loop) -->
+          <div class="marquee-group" aria-hidden="true">
+            <span class="marquee-item"><img src="assets/corndog-marquee.svg" alt="" class="marquee-corndog" /><span>Corndog Siger</span></span>
+            <span class="marquee-item"><img src="assets/corndog-marquee.svg" alt="" class="marquee-corndog" /><span>Corndog Siger</span></span>
+            <span class="marquee-item"><img src="assets/corndog-marquee.svg" alt="" class="marquee-corndog" /><span>Corndog Siger</span></span>
+            <span class="marquee-item"><img src="assets/corndog-marquee.svg" alt="" class="marquee-corndog" /><span>Corndog Siger</span></span>
+            <span class="marquee-item"><img src="assets/corndog-marquee.svg" alt="" class="marquee-corndog" /><span>Corndog Siger</span></span>
+            <span class="marquee-item"><img src="assets/corndog-marquee.svg" alt="" class="marquee-corndog" /><span>Corndog Siger</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         03 / ABOUT SECTION
+    ========================================================== -->
+    <section class="sec-about" id="tentang" aria-labelledby="aboutTitle">
+      <div class="pattern-bg pattern-corndog" aria-hidden="true"></div>
+      <div class="about-sunburst-bg" aria-hidden="true">
+        <img src="assets/about-sunburst.png" alt="" />
+      </div>
+
+      <div class="container about-grid">
+        <div class="about-copy">
+          <div class="about-logo-wrap">
+            <img src="assets/logo-color.png" alt="Logo Corndog Siger" class="about-logo" id="aboutTitle" />
+          </div>
+          <p class="about-text">
+            Berawal sejak 4 tahun lalu di Jakarta Timur dan hadir secara mandiri di Beji, Depok selama 2 tahun terakhir, Corndog Siger Beji fokus menghadirkan camilan Korean street food spesial corndog yang jadi favorit mahasiswa. Buka setiap hari pukul 11.00–23.00 WIB, kami melayani pembelian hangat langsung di lapak maupun pemesanan online corndog frozen siap goreng.
+          </p>
+          <div class="cta-row">
+            <a
+              href="https://wa.me/6282248846396?text=Halo%20Corndog%20Siger%20Beji%2C%20saya%20mau%20pesan%20corndog!"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-yellow"
+            >
+              <span>Pesan Sekarang</span>
+              <img src="assets/icon-wa-dark.svg" alt="" class="btn-icon-wa" aria-hidden="true" />
+            </a>
+            <a href="#menu-asin" class="btn btn-outline-red">
+              <span>Lihat Menu</span>
+              <img src="assets/corndog-btn-red.svg" alt="" class="btn-icon-corndog" aria-hidden="true" />
+            </a>
+          </div>
+        </div>
+
+        <div class="about-visual">
+          <img
+            src="assets/corndog-sticker.svg"
+            alt=""
+            class="about-sticker-corndog"
+            aria-hidden="true"
+          />
+          <div class="booth-photo-card">
+            <img
+              src="assets/booth-photo.png"
+              alt="Lapak Corndog Siger Beji Timur, Depok"
+              class="booth-photo-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-sticker-hashtag" aria-label="#SigerSipalingLumer">
+            <span class="sticker-hash">#</span>
+            <span class="sticker-words">
+              <span>Siger</span>
+              <span>Sipaling</span>
+              <span>Lumer</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         04 / MENU CORNDOG ASIN (INTERACTIVE SLIDER)
+    ========================================================== -->
+    <section class="sec-menu sec-menu-asin" id="menu-asin" aria-labelledby="titleMenuAsin">
+      <div class="menu-bg-petir" aria-hidden="true">
+        <img src="assets/bg-petir-asin.svg" alt="" class="menu-bg-petir-img" />
+      </div>
+
+      <div class="menu-header">
+        <h2 class="menu-badge menu-badge-red" id="titleMenuAsin">MENU CORNDOG ASIN</h2>
+      </div>
+
+      <div
+        class="menu-carousel"
+        id="sliderAsin"
+        data-slider="asin"
+        role="region"
+        aria-roledescription="carousel"
+        aria-label="Menu Corndog Asin"
+      >
+        <div class="carousel-stage" data-carousel-stage></div>
+
+        <div class="slider-controls">
+          <button type="button" class="circle-ctrl asin-prev" data-carousel-prev aria-label="Menu asin sebelumnya">
+            <img src="assets/icon-arrow-left-dark.svg" alt="" width="18" height="18" aria-hidden="true" />
+          </button>
+          <div class="dots-row asin-dots" data-carousel-dots role="tablist" aria-label="Indikator menu asin"></div>
+          <button type="button" class="circle-ctrl asin-next" data-carousel-next aria-label="Menu asin berikutnya">
+            <img src="assets/icon-arrow-right-white.svg" alt="" width="18" height="18" aria-hidden="true" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         05 / MENU CORNDOG MANIS (INTERACTIVE SLIDER)
+    ========================================================== -->
+    <section class="sec-menu sec-menu-manis" id="menu-manis" aria-labelledby="titleMenuManis">
+      <div class="menu-bg-petir" aria-hidden="true">
+        <img src="assets/bg-petir-manis.svg" alt="" class="menu-bg-petir-img" />
+      </div>
+
+      <div class="menu-header">
+        <h2 class="menu-badge menu-badge-yellow" id="titleMenuManis">MENU CORNDOG MANIS</h2>
+      </div>
+
+      <div
+        class="menu-carousel"
+        id="sliderManis"
+        data-slider="manis"
+        role="region"
+        aria-roledescription="carousel"
+        aria-label="Menu Corndog Manis"
+      >
+        <div class="carousel-stage" data-carousel-stage></div>
+
+        <div class="slider-controls">
+          <button type="button" class="circle-ctrl manis-prev" data-carousel-prev aria-label="Menu manis sebelumnya">
+            <img src="assets/icon-arrow-left-white.svg" alt="" width="18" height="18" aria-hidden="true" />
+          </button>
+          <div class="dots-row manis-dots" data-carousel-dots role="tablist" aria-label="Indikator menu manis"></div>
+          <button type="button" class="circle-ctrl manis-next" data-carousel-next aria-label="Menu manis berikutnya">
+            <img src="assets/icon-arrow-right-white.svg" alt="" width="18" height="18" aria-hidden="true" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         06 / FROZEN FOOD SECTION
+    ========================================================== -->
+    <section class="sec-frozen" id="frozen" aria-labelledby="titleFrozen">
+      <div class="frozen-starburst-bg" aria-hidden="true">
+        <img src="assets/bg-frozen-starburst.svg" alt="" />
+      </div>
+
+      <div class="container frozen-grid">
+        <div class="frozen-copy">
+          <h2 class="frozen-title" id="titleFrozen">
+            CORNDOG FROZEN,<br />SIAP GORENG KAPAN AJA
+          </h2>
+          <p class="frozen-desc">
+            Lagi mager keluar kos atau butuh camilan nugas tengah malam? Pesan Corndog Frozen dalam kemasan vakum higienis langsung via WhatsApp. Terjual lebih dari 50 tusuk online setiap minggunya!
+          </p>
+          <div class="cta-row">
+            <a
+              href="https://wa.me/6282248846396?text=Halo%20Corndog%20Siger%20Beji%2C%20saya%20mau%20pesan%20paket%20Corndog%20Frozen!"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-yellow"
+            >
+              <span>Pesan Sekarang</span>
+              <img src="assets/icon-wa-dark.svg" alt="" class="btn-icon-wa" aria-hidden="true" />
+            </a>
+            <a href="#menu-asin" class="btn btn-outline-white">
+              <span>Lihat Menu</span>
+              <img src="assets/corndog-btn-white.svg" alt="" class="btn-icon-corndog" aria-hidden="true" />
+            </a>
+          </div>
+        </div>
+
+        <div class="frozen-visual">
+          <div class="frozen-pack-tilt">
+            <img src="assets/frozen-frame.svg" alt="" class="frozen-pack-frame" aria-hidden="true" />
+            <img
+              src="assets/frozen-pack.png"
+              alt="Kemasan Vakum Corndog Siger Frozen Siap Goreng"
+              class="frozen-pack-img"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         07 / LOKASI & KONTAK SECTION
+    ========================================================== -->
+    <section class="sec-lokasi" id="lokasi" aria-labelledby="titleLokasi">
+      <div class="pattern-bg pattern-corndog" aria-hidden="true"></div>
+
+      <div class="container lokasi-grid">
+        <div class="lokasi-info">
+          <h2 class="lokasi-title" id="titleLokasi">
+            TEMUKAN KAMI<br />DI BEJI, DEPOK
+          </h2>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <div class="contact-head">
+                <img src="assets/icon-pin-red.svg" alt="" class="contact-icon" aria-hidden="true" />
+                <span class="contact-label-mobile">Alamat Lapak</span>
+              </div>
+              <div class="contact-body">
+                <p class="contact-label-desktop">Alamat Lapak</p>
+                <p class="contact-value">
+                  Beji Tim., Kecamatan Beji, Kota Depok, Jawa Barat 16421<br />
+                  <a href="https://maps.app.goo.gl/KYUiynLAgxcrTJJP6" target="_blank" rel="noopener noreferrer" class="contact-link">(https://s.id/LokasiCorndogSigerBeji)</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-head">
+                <img src="assets/icon-clock-red.svg" alt="" class="contact-icon" aria-hidden="true" />
+                <span class="contact-label-mobile">Jam Operasional</span>
+              </div>
+              <div class="contact-body">
+                <p class="contact-label-desktop">Jam Operasional</p>
+                <p class="contact-value">Buka Setiap Hari, 11.00 – 23.00 WIB</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-head">
+                <img src="assets/icon-phone-red.svg" alt="" class="contact-icon" aria-hidden="true" />
+                <span class="contact-label-mobile">WhatsApp Order</span>
+              </div>
+              <div class="contact-body">
+                <p class="contact-label-desktop">WhatsApp Order</p>
+                <p class="contact-value">
+                  <a href="https://wa.me/6282248846396" target="_blank" rel="noopener noreferrer" class="contact-link">+62 822-4884-6396</a> (Offline &amp; Order Online Frozen)
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-head">
+                <img src="assets/icon-ig-red.svg" alt="" class="contact-icon" aria-hidden="true" />
+                <span class="contact-label-mobile">Instagram Resmi</span>
+              </div>
+              <div class="contact-body">
+                <p class="contact-label-desktop">Instagram Resmi</p>
+                <p class="contact-value">
+                  <a href="https://instagram.com/corndogsiger.beji" target="_blank" rel="noopener noreferrer" class="contact-link">@corndogsiger.beji</a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta-row">
+            <a
+              href="https://wa.me/6282248846396?text=Halo%20Corndog%20Siger%20Beji%2C%20saya%20mau%20pesan%20corndog!"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-yellow"
+            >
+              <span>Pesan Sekarang</span>
+              <img src="assets/icon-wa-dark.svg" alt="" class="btn-icon-wa" aria-hidden="true" />
+            </a>
+            <a href="#menu-asin" class="btn btn-outline-red">
+              <span>Lihat Menu</span>
+              <img src="assets/corndog-btn-red.svg" alt="" class="btn-icon-corndog" aria-hidden="true" />
+            </a>
+          </div>
+        </div>
+
+        <!-- Live Interactive Google Maps Embed (Real Corndog Siger Beji Timur, Depok) -->
+        <div class="map-card">
+          <iframe
+            title="Lokasi Lapak Corndog Siger Beji Timur, Depok"
+            src="https://maps.google.com/maps?q=-6.3759795,106.825272+(Corndog+Siger+Beji+Timur)&t=&z=17&ie=UTF8&iwloc=B&output=embed"
+            class="map-iframe"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+          <a
+            href="https://maps.app.goo.gl/KYUiynLAgxcrTJJP6"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="map-open-pill"
+          >
+            Buka di Google Maps &#8599;
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       08 / FOOTER SECTION
+  ========================================================== -->
+  <footer class="site-footer" id="kontak">
+    <div class="footer-accent-bar" aria-hidden="true"></div>
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <a href="#beranda" class="brand-lockup footer-brand-lockup" aria-label="Corndog Siger Beji">
+            <span class="brand-logo-box">
+              <img src="assets/logo-white.png" alt="Logo Corndog Siger" class="brand-logo-img" />
+            </span>
+            <img src="assets/siluet-divider.svg" alt="" class="brand-divider" aria-hidden="true" />
+            <span class="brand-hashtag">
+              <span class="brand-hash">#</span>
+              <span class="brand-hash-words">
+                <span>Siger</span>
+                <span>Sipaling</span>
+                <span>Lumer</span>
+              </span>
+            </span>
+          </a>
+          <p class="footer-tagline">
+            Corndog hangat dari Beji, Depok.<br class="br-desktop" />
+            Bisa dinikmati langsung atau dipesan dalam versi frozen.
+          </p>
+          <a
+            href="https://wa.me/6282248846396?text=Halo%20Corndog%20Siger%20Beji%2C%20saya%20mau%20pesan%20corndog!"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-yellow btn-footer-cta"
+          >
+            <span>Pesan Sekarang</span>
+            <img src="assets/icon-wa-dark.svg" alt="" class="btn-icon-wa" aria-hidden="true" />
+          </a>
+        </div>
+
+        <!-- Navigation & Contact Columns (Side-by-side kanan-kiri on Mobile too!) -->
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h3 class="footer-col-title">Jelajahi</h3>
+            <ul class="footer-nav-list">
+              <li><a href="#tentang">Tentang Kami</a></li>
+              <li><a href="#menu-asin">Menu Asin</a></li>
+              <li><a href="#menu-manis">Menu Manis</a></li>
+              <li><a href="#frozen">Frozen Food</a></li>
+              <li><a href="#lokasi">Lokasi</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col footer-col-contact">
+            <h3 class="footer-col-title">Kontak dan Lokasi</h3>
+            <ul class="footer-contact-list">
+              <li>
+                <img src="assets/icon-pin-yellow.svg" alt="" class="footer-c-icon" aria-hidden="true" />
+                <span>Beji Timur, Depok</span>
+              </li>
+              <li>
+                <img src="assets/icon-clock-yellow.svg" alt="" class="footer-c-icon" aria-hidden="true" />
+                <span><span class="hide-mobile">Buka Setiap Hari, </span>11.00 – 23.00 WIB</span>
+              </li>
+              <li>
+                <img src="assets/icon-wa-yellow.svg" alt="" class="footer-c-icon" aria-hidden="true" />
+                <a href="https://wa.me/6282248846396" target="_blank" rel="noopener noreferrer">+62 822-4884-6396<span class="hide-mobile"> (WhatsApp)</span></a>
+              </li>
+              <li>
+                <img src="assets/icon-ig-yellow.svg" alt="" class="footer-c-icon" aria-hidden="true" />
+                <a href="https://instagram.com/corndogsiger.beji" target="_blank" rel="noopener noreferrer">@corndogsiger.beji</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-divider" aria-hidden="true"></div>
+        <p class="footer-copyright">© 2026 Corndog Siger Beji. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Kembali ke atas" title="Kembali ke atas">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M12 19V5M5 12L12 5L19 12" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
