@@ -1944,8 +1944,8 @@ button {
   }
 
   .hero-wordmark {
-    top: 132px;
     width: min(355px, 90vw);
+    top: calc((var(--header-h) + var(--wheel-top)) / 2 - (min(355px, 90vw) * 294 / 1019.79) / 2);
   }
 
   .circle-ctrl {
