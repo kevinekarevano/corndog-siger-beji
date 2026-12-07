@@ -214,7 +214,7 @@
     asin: {
       defaultIndex: 1, // Sosis Mozarella (exact Figma default active!)
       items: [
-        { name: 'Sosis Original', price: '10K', img: 'assets/menu-sosis-original.png' },
+        { name: 'Sosis Original', price: '9K', img: 'assets/menu-sosis-original.png' },
         { name: 'Sosis Mozarella', price: '10K', img: 'assets/menu-sosis-mozarella.png' },
         { name: 'Mozarella Original', price: '10K', img: 'assets/menu-mozarella-original.png' },
         { name: 'Sosis Kentang', price: '12K', img: 'assets/menu-sosis-kentang.png' },

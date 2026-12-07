@@ -1151,19 +1151,17 @@ button {
   gap: 22px;
 }
 
-.asin-prev {
-  background-color: rgba(131, 25, 44, 0.08);
-  border: 1.2px solid rgba(131, 25, 44, 0.4);
+.circle-ctrl:focus-visible {
+  outline: 3px solid var(--ink-dark);
+  outline-offset: 3px;
 }
 
-.asin-prev:hover {
-  background-color: rgba(131, 25, 44, 0.18);
-}
-
+.asin-prev,
 .asin-next {
   background-color: var(--red-hero-edge);
 }
 
+.asin-prev:hover,
 .asin-next:hover {
   background-color: #9e1714;
 }
