@@ -24,6 +24,7 @@
     { id: 'menu-manis', nav: 'menu' },
     { id: 'frozen', nav: 'frozen' },
     { id: 'lokasi', nav: 'lokasi' },
+    { id: 'faq', nav: 'lokasi' },
     { id: 'kontak', nav: 'kontak' }
   ];
 
@@ -245,20 +246,25 @@
     const count = items.length;
     let activeIndex = config.defaultIndex;
 
+    const existingCards = Array.from(stage.querySelectorAll('.menu-card'));
     const cards = items.map((item, idx) => {
-      const card = document.createElement('button');
-      card.type = 'button';
-      card.className = 'menu-card';
-      card.setAttribute('aria-label', `${item.name} — Harga ${item.price}`);
-      card.innerHTML = `
-        <div class="menu-card-scrim" aria-hidden="true"></div>
-        <div class="menu-card-photo-wrap">
-          <img src="${item.img}" alt="${item.name}" class="menu-card-photo" loading="lazy" draggable="false" />
-        </div>
-        <span class="menu-card-badge">${item.price}</span>
-        <span class="menu-card-order-hint" aria-hidden="true">Pesan WA &#8599;</span>
-        <span class="menu-card-title">${item.name}</span>
-      `;
+      let card = existingCards[idx];
+      if (!card) {
+        card = document.createElement('button');
+        card.type = 'button';
+        card.className = 'menu-card';
+        card.setAttribute('aria-label', `${item.name}: Harga ${item.price}`);
+        card.innerHTML = `
+          <div class="menu-card-scrim" aria-hidden="true"></div>
+          <div class="menu-card-photo-wrap">
+            <img src="${item.img}" alt="${item.name}" class="menu-card-photo" loading="lazy" draggable="false" />
+          </div>
+          <span class="menu-card-badge">${item.price}</span>
+          <span class="menu-card-order-hint" aria-hidden="true">Pesan WA &#8599;</span>
+          <span class="menu-card-title">${item.name}</span>
+        `;
+        stage.appendChild(card);
+      }
 
       card.addEventListener('click', () => {
         if (idx === activeIndex) {
@@ -272,7 +278,6 @@
         }
       });
 
-      stage.appendChild(card);
       return card;
     });
 
